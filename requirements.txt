@@ -2,7 +2,7 @@ arxiv==1.4.7
 beautifulsoup4==4.12.2
 colorama==0.4.6
 fitz==0.0.1.dev2
-gradio==3.27.0
+gradio==6.7.0
 gym==0.26.2
 keyboard==0.13.5
 latex2mathml==3.75.2
